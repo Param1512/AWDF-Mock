@@ -1,12 +1,38 @@
 :root {
   font-family: system-ui, sans-serif;
-  color: #242b39;
-  background: #f4f6fa;
   line-height: 1.5;
 }
 
 body {
   margin: 0;
+}
+
+.app {
+  min-height: 100vh;
+  color: var(--text-color);
+  background: var(--page-color);
+}
+
+.theme-light {
+  color-scheme: light;
+  --text-color: #242b39;
+  --page-color: #f4f6fa;
+  --panel-color: white;
+  --border-color: #dce2ec;
+  --footer-color: #535e71;
+  --active-color: var(--theme-color);
+  --active-text: white;
+}
+
+.theme-dark {
+  color-scheme: dark;
+  --text-color: #e8edf5;
+  --page-color: #161b25;
+  --panel-color: #212938;
+  --border-color: #49566b;
+  --footer-color: #b7c3d4;
+  --active-color: #a9caff;
+  --active-text: #161b25;
 }
 
 .portfolio {
@@ -22,6 +48,7 @@ body {
 nav {
   display: flex;
   gap: 1rem;
+  margin-top: 1rem;
 }
 
 nav a {
@@ -30,22 +57,22 @@ nav a {
   border-radius: 0.25rem;
 }
 
-nav a[aria-current='location'] {
-  background: var(--theme-color);
-  color: white;
+nav a[aria-current] {
+  background: var(--active-color);
+  color: var(--active-text);
   text-decoration: none;
 }
 
 section {
   margin-top: 1rem;
   padding: 1rem 1.25rem;
-  background: white;
-  border: 1px solid #dce2ec;
+  background: var(--panel-color);
+  border: 1px solid var(--border-color);
   border-radius: 0.5rem;
 }
 
 section:target {
-  border-color: var(--theme-color);
+  border-color: var(--active-color);
 }
 
 h2 {
@@ -54,5 +81,28 @@ h2 {
 
 footer {
   padding-top: 1rem;
-  color: #535e71;
+  color: var(--footer-color);
+}
+
+button {
+  margin-top: 1rem;
+  font: inherit;
+}
+
+label,
+textarea {
+  display: block;
+}
+
+textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 6rem;
+  font: inherit;
+  resize: vertical;
+}
+
+.message-preview {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
