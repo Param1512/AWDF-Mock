@@ -1,0 +1,58 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #242b39;
+  background: #f4f6fa;
+  line-height: 1.5;
+}
+
+body {
+  margin: 0;
+}
+
+.portfolio {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.site-header h1 {
+  margin: 0 0 1rem;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  padding: 0.4rem 0.65rem;
+  color: inherit;
+  border-radius: 0.25rem;
+}
+
+nav a[aria-current='location'] {
+  background: var(--theme-color);
+  color: white;
+  text-decoration: none;
+}
+
+section {
+  margin-top: 1rem;
+  padding: 1rem 1.25rem;
+  background: white;
+  border: 1px solid #dce2ec;
+  border-radius: 0.5rem;
+}
+
+section:target {
+  border-color: var(--theme-color);
+}
+
+h2 {
+  margin: 0;
+}
+
+footer {
+  padding-top: 1rem;
+  color: #535e71;
+}
