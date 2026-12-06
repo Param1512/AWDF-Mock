@@ -5,6 +5,7 @@ import NavBar from './components/NavBar.jsx'
 import About from './components/About.jsx'
 import Skills from './components/Skills.jsx'
 import Footer from './components/Footer.jsx'
+import Projects from './components/Projects.jsx'
 
 const sections = [
   { id: 'about', label: 'About' },
@@ -44,17 +45,6 @@ function Home() {
         <Skills skillList={skillList} />
       </div>
     </>
-  )
-}
-
-function Projects() {
-  return (
-    <section>
-      <h2>Projects</h2>
-      <ul>
-        <li>Campus Portfolio</li>
-      </ul>
-    </section>
   )
 }
 
